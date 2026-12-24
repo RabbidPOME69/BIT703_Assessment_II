@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aotearoa Adventure Gear | Shopping Cart</title>
+
+  <!-- Local Bootstrap 5 CSS (no CDN required) -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+
+  <!-- Custom CSS files -->
+  <link rel="stylesheet" href="css/custom-nav.css">
+  <link rel="stylesheet" href="css/custom-style.css">
+</head>
+<body>
+
+  <!-- Header & Main Navigation (matches index.html, without search bar) -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-md container py-2" aria-label="Primary Navigation">
+
+      <!-- Brand Logo / Icon -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/BIT703-A2-01-AotearoaAdventureGearLogo-Graphic-2025-04.png"
+             alt="Aotearoa Adventure Gear Logo" class="brand-logo me-2">
+      </a>
+
+      <!-- Mobile menu toggle button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+
+        <!-- Primary Navigation Links -->
+        <ul class="navbar-nav ms-auto align-items-md-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item d-none d-md-flex align-items-center text-muted" aria-hidden="true">|</li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+          <li class="nav-item d-none d-md-flex align-items-center text-muted" aria-hidden="true">|</li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item d-none d-md-flex align-items-center text-muted" aria-hidden="true">|</li>
+          <li class="nav-item"><a class="nav-link" href="index.html#help">Help</a></li>
+          <li class="nav-item ms-md-3 mt-2 mt-md-0">
+            <a class="btn btn-aag-primary btn-sm text-nowrap" href="shopping-cart.html">Your Cart</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-4">
+
+    <!-- Checkout Step Indicator -->
+    <div class="checkout-steps mb-4" aria-label="Checkout Progress">
+      <span class="checkout-step active">1. Shopping Cart</span>
+      <span class="checkout-step">2. Shipping Details</span>
+      <span class="checkout-step">3. Payment Options</span>
+    </div>
+
+    <div class="row g-5">
+
+      <!-- Left Column: Cart Items -->
+      <section class="col-12 col-lg-7" aria-labelledby="cart-heading">
+        <h1 id="cart-heading" class="h3 mb-3">Shopping Cart</h1>
+        <hr class="section-divider mt-0">
+
+        <div id="cartItemsList">
+
+          <!-- Cart Item 1 -->
+          <article class="row align-items-center g-3 pb-3 border-bottom cart-item" data-item-id="item-1" data-price="449" data-last-qty="1">
+            <div class="col-4 col-sm-3">
+              <div class="wireframe-img-box rounded" style="height: 90px;">[Tent Img]</div>
+            </div>
+            <div class="col-8 col-sm-6">
+              <h2 class="h6 mb-1">Aoraki 2-Person Alpine Tent</h2>
+              <p class="small text-muted mb-1">Colour: Pounamu Forest Green</p>
+              <p class="fw-bold mb-0">$449.00 NZD</p>
+            </div>
+            <div class="col-12 col-sm-3">
+              <label for="qtyItem1" class="form-label small mb-1">Qty</label>
+              <input type="number" id="qtyItem1" class="form-control form-control-sm cart-qty-input"
+                     value="1" min="0" max="20" step="1" required>
+              <div class="invalid-feedback small">Use 0–20 whole units.</div>
+            </div>
+          </article>
+
+          <!-- Cart Item 2 -->
+          <article class="row align-items-center g-3 py-3 border-bottom cart-item" data-item-id="item-2" data-price="119" data-last-qty="1">
+            <div class="col-4 col-sm-3">
+              <div class="wireframe-img-box rounded" style="height: 90px;">[Merino Img]</div>
+            </div>
+            <div class="col-8 col-sm-6">
+              <h2 class="h6 mb-1">Central Otago Merino Top</h2>
+              <p class="small text-muted mb-1">Size: Medium</p>
+              <p class="fw-bold mb-0">$119.00 NZD</p>
+            </div>
+            <div class="col-12 col-sm-3">
+              <label for="qtyItem2" class="form-label small mb-1">Qty</label>
+              <input type="number" id="qtyItem2" class="form-control form-control-sm cart-qty-input"
+                     value="1" min="0" max="20" step="1" required>
+              <div class="invalid-feedback small">Use 0–20 whole units.</div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty Cart Notice (shown automatically if all items are set to 0) -->
+        <div id="emptyCartMessage" class="alert alert-light border my-3 d-none" role="status">
+          Your shopping cart is empty. Visit the <a href="shop.html" class="alert-link">Shop</a> to add gear.
+        </div>
+
+        <!-- Action Buttons: Next (left) and Cancel (right) -->
+        <div class="d-flex gap-3 mt-4">
+          <a href="shipping-details.html" class="btn btn-aag-primary btn-lg px-4">Next</a>
+          <a href="shop.html" class="btn btn-outline-secondary btn-lg px-4">Cancel</a>
+        </div>
+      </section>
+
+      <!-- Right Column: Summary -->
+      <aside class="col-12 col-lg-5" aria-labelledby="summary-heading">
+        <h2 id="summary-heading" class="h3 mb-3">Summary</h2>
+        <hr class="section-divider mt-0">
+
+        <div class="summary-box">
+
+          <!-- Item 1 -->
+          <div class="d-flex align-items-center gap-3 mb-3 summary-item" data-item-id="item-1">
+            <div class="wireframe-img-box rounded flex-shrink-0" style="width: 85px; height: 70px;">
+              [Tent Img]
+            </div>
+            <div>
+              <p class="text-uppercase small fw-bold mb-1">Aoraki 2-Person Alpine Tent</p>
+              <p class="price-tag mb-0 summary-item-price">$449.00</p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="d-flex align-items-center gap-3 mb-3 summary-item" data-item-id="item-2">
+            <div class="wireframe-img-box rounded flex-shrink-0" style="width: 85px; height: 70px;">
+              [Merino Img]
+            </div>
+            <div>
+              <p class="text-uppercase small fw-bold mb-1">Central Otago Merino Top</p>
+              <p class="price-tag mb-0 summary-item-price">$119.00</p>
+            </div>
+          </div>
+
+          <hr>
+
+          <!-- Collapsible Voucher Row -->
+          <div class="mb-2">
+            <a class="d-flex justify-content-between align-items-center text-decoration-none text-dark small fw-bold"
+               data-bs-toggle="collapse" href="#voucherCollapse" role="button"
+               aria-expanded="false" aria-controls="voucherCollapse">
+              <span>HAVE A VOUCHER?</span>
+              <span>&#9662;</span>
+            </a>
+            <div class="collapse mt-2" id="voucherCollapse">
+              <div class="input-group input-group-sm">
+                <input type="text" class="form-control" placeholder="Enter promo code" aria-label="Promo code">
+                <button class="btn btn-outline-secondary" type="button">Apply</button>
+              </div>
+            </div>
+          </div>
+
+          <hr>
+
+          <!-- Subtotal, Shipping, and Taxes Summary -->
+          <div class="d-flex justify-content-between small mb-2">
+            <span class="text-uppercase text-muted">Subtotal</span>
+            <span id="orderSubtotal" class="fw-semibold">$568.00</span>
+          </div>
+          <div class="d-flex justify-content-between small mb-2">
+            <span class="text-uppercase text-muted">Shipping</span>
+            <span id="shippingCost" class="fw-semibold">FREE</span>
+          </div>
+          <div class="d-flex justify-content-between small mb-2">
+            <span class="text-uppercase text-muted">Taxes (GST 15%)</span>
+            <span id="orderTaxes" class="fw-semibold">$85.20</span>
+          </div>
+
+          <hr>
+
+          <!-- Total -->
+          <div class="d-flex justify-content-between align-items-center fs-4 fw-bold">
+            <span class="text-uppercase">Total</span>
+            <span id="finalOrderTotal">$653.20 NZD</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer (matches index.html style, without logo, address, or sub columns) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="text-center small">
+        <p class="mb-0">
+          <a href="index.html">Home</a>
+          <span class="mx-2 opacity-75" aria-hidden="true">|</span>
+          <a href="index.html#about">About</a>
+          <span class="mx-2 opacity-75" aria-hidden="true">|</span>
+          <a href="shop.html">Shop</a>
+          <span class="mx-2 opacity-75" aria-hidden="true">|</span>
+          <a href="index.html#help">Help</a>
+        </p>
+      </div>
+
+      <hr class="border-secondary my-4">
+      <p class="text-center small mb-0">&copy; 2026 Aotearoa Adventure Gear Ltd.</p>
+    </div>
+  </footer>
+
+  <!-- Local Bootstrap 5 JS Bundle -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/custom-script.js"></script>
+</body>
+</html>

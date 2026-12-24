@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aotearoa Adventure Gear | Product Details</title>
+
+  <!-- Local Bootstrap 5 CSS (no CDN required) -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+
+  <!-- Custom CSS files -->
+  <link rel="stylesheet" href="css/custom-nav.css">
+  <link rel="stylesheet" href="css/custom-style.css">
+</head>
+<body>
+
+  <!-- Header & Main Navigation (matches index.html, without search bar) -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-md container py-2" aria-label="Primary Navigation">
+      <!-- Brand Logo / Icon -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/BIT703-A2-01-AotearoaAdventureGearLogo-Graphic-2025-04.png"
+             alt="Aotearoa Adventure Gear Logo" class="brand-logo me-2">
+      </a>
+
+      <!-- Mobile menu toggle button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <!-- Primary Navigation Links -->
+        <ul class="navbar-nav ms-auto align-items-md-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item d-none d-md-flex align-items-center text-muted" aria-hidden="true">|</li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+          <li class="nav-item d-none d-md-flex align-items-center text-muted" aria-hidden="true">|</li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item d-none d-md-flex align-items-center text-muted" aria-hidden="true">|</li>
+          <li class="nav-item"><a class="nav-link" href="index.html#help">Help</a></li>
+          <li class="nav-item ms-md-3 mt-2 mt-md-0">
+            <a class="btn btn-aag-primary btn-sm text-nowrap" href="shopping-cart.html">Your Cart</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Main Product Split Section -->
+    <div class="container my-4">
+      <section class="row g-4" aria-labelledby="product-title">
+        <!-- Left Column: Main Product Image -->
+        <div class="col-12 col-md-6">
+          <div class="wireframe-img-box rounded" style="height: 340px;">
+            [Main Product Photo: Aoraki 2-Person Alpine Tent]
+          </div>
+        </div>
+
+        <!-- Right Column: Title, 5-Star Rating, Price + Colour, Description & Add to Cart -->
+        <div class="col-12 col-md-6">
+          <h1 id="product-title" class="h2 mb-2">Aoraki 2-Person Alpine Tent</h1>
+
+          <!-- Product 5-Star Rating & Number of Reviews -->
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <span class="star-rating" aria-label="4.9 out of 5 stars" role="img">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <a href="#customer-reviews" class="small text-muted text-decoration-none">(38 reviews)</a>
+          </div>
+
+          <!-- Product Selection Form with HTML5 & JS Validation (Task 3a) -->
+          <form action="shopping-cart.html" method="get" id="productDetailForm" novalidate>
+            <!-- Price and Colour Selection Side-by-Side -->
+            <div class="row g-3 align-items-start mb-3">
+              <div class="col-auto">
+                <p class="price-tag fs-3 mb-0 text-nowrap" style="line-height: 2.375rem;">$449.00 NZD</p>
+              </div>
+              <div class="col-12 col-sm" style="max-width: 280px;">
+                <label for="tentColour" class="visually-hidden">Colour</label>
+                <select id="tentColour" name="colour" class="form-select" required>
+                  <option value="">Choose a colour...</option>
+                  <option value="pounamu" selected>Pounamu Forest Green</option>
+                  <option value="alpine-gold">High-Visibility Alpine Gold</option>
+                </select>
+                <div class="invalid-feedback">Please select a product colour.</div>
+              </div>
+            </div>
+
+            <hr class="section-divider my-3">
+
+            <p class="mb-4">
+              Engineered for unpredictable New Zealand alpine weather, the Aoraki 2-Person Alpine Tent combines aircraft-grade DAC aluminium poles with a 5,000mm waterproof ripstop fly and dual gear vestibules.
+            </p>
+
+            <div>
+              <button type="submit" class="btn btn-aag-primary btn-lg px-5">Add to Cart</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <!-- Full-Width Similar Products Banner -->
+    <section class="similar-products-banner py-5 my-4" aria-labelledby="similar-products-heading">
+      <div class="container">
+        <h2 id="similar-products-heading" class="h3 mb-4">Similar Products</h2>
+
+        <div class="row g-4">
+          <!-- Similar Product 1 -->
+          <div class="col-12 col-sm-6 col-md-4">
+            <a href="product-detail.html" class="text-decoration-none text-reset d-block h-100">
+              <article class="card product-card">
+                <div class="wireframe-img-box">[Fiordland Rain Shell]</div>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h6 card-title">Fiordland Gore-Tex Shell</h3>
+                  <p class="price-tag mb-0 mt-auto">$329.00 NZD</p>
+                </div>
+              </article>
+            </a>
+          </div>
+
+          <!-- Similar Product 2 -->
+          <div class="col-12 col-sm-6 col-md-4">
+            <a href="product-detail.html" class="text-decoration-none text-reset d-block h-100">
+              <article class="card product-card">
+                <div class="wireframe-img-box">[Routeburn 65L Pack]</div>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h6 card-title">Routeburn 65L Tramping Pack</h3>
+                  <p class="price-tag mb-0 mt-auto">$289.00 NZD</p>
+                </div>
+              </article>
+            </a>
+          </div>
+
+          <!-- Similar Product 3 -->
+          <div class="col-12 col-sm-6 col-md-4">
+            <a href="product-detail.html" class="text-decoration-none text-reset d-block h-100">
+              <article class="card product-card">
+                <div class="wireframe-img-box">[Southern Cross Sleeping Bag]</div>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="h6 card-title">Southern Cross -5°C Down Bag</h3>
+                  <p class="price-tag mb-0 mt-auto">$379.00 NZD</p>
+                </div>
+              </article>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- User Reviews Section -->
+    <section id="customer-reviews" class="container my-5" aria-labelledby="reviews-heading">
+      <h2 id="reviews-heading" class="h3 mb-4">Reviews</h2>
+
+      <!-- Review 1 -->
+      <article class="row g-3 align-items-start">
+        <div class="col-12 col-md-4">
+          <div class="d-flex align-items-center gap-3">
+            <div class="reviewer-photo rounded-circle flex-shrink-0" aria-label="Reviewer photo">
+              [Photo]
+            </div>
+            <div>
+              <p class="fw-bold mb-0">KiwiTramper88</p>
+              <p class="small text-muted mb-0">14 November 2026</p>
+              <span class="star-rating small" aria-label="5 out of 5 stars" role="img">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-8">
+          <p class="mb-0">
+            Took this tent up the Mueller Hut ridge in fierce nor'westers and heavy rain. It stayed completely dry inside and barely flexed in the wind. Super quick to pitch even with cold hands.
+          </p>
+        </div>
+      </article>
+
+      <hr class="review-divider">
+
+      <!-- Review 2 -->
+      <article class="row g-3 align-items-start">
+        <div class="col-12 col-md-4">
+          <div class="d-flex align-items-center gap-3">
+            <div class="reviewer-photo rounded-circle flex-shrink-0" aria-label="Reviewer photo">
+              [Photo]
+            </div>
+            <div>
+              <p class="fw-bold mb-0">AlpineKate</p>
+              <p class="small text-muted mb-0">28 October 2026</p>
+              <span class="star-rating small" aria-label="5 out of 5 stars" role="img">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-8">
+          <p class="mb-0">
+            Plenty of room for two people plus both 6

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aotearoa Adventure Gear | Home</title>
+
+  <!-- Local Bootstrap 5 CSS (no CDN required) -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+
+  <!-- Custom CSS files -->
+  <link rel="stylesheet" href="css/custom-nav.css">
+  <link rel="stylesheet" href="css/custom-style.css">
+</head>
+<body>
+
+  <!-- Header & Main Navigation -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-md container py-2" aria-label="Primary Navigation">
+      <!-- Brand Logo / Icon -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/BIT703-A2-01-AotearoaAdventureGearLogo-Graphic-2025-04.png"
+             alt="Aotearoa Adventure Gear Logo" class="brand-logo me-2">
+      </a>
+
+      <!-- Mobile menu toggle button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+
+        <!-- Search Bar in Header -->
+        <form action="shop.html" method="get" class="d-flex my-2 my-md-0 mx-md-3 flex-grow-1"
+              style="max-width: 320px;" role="search" id="headerSearchForm">
+          <div class="input-group input-group-sm">
+            <span class="input-group-text bg-white border-end-0 text-muted" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor">
+                <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+              </svg>
+            </span>
+            <label for="headerSearchInput" class="visually-hidden">Search gear</label>
+            <input type="search" id="headerSearchInput" name="q" class="form-control border-start-0 ps-0"
+                   maxlength="60" placeholder="Search...">
+          </div>
+        </form>
+
+        <!-- Primary Navigation Links -->
+        <ul class="navbar-nav ms-auto align-items-md-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item d-none d-md-flex align-items-center text-muted" aria-hidden="true">|</li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+          <li class="nav-item d-none d-md-flex align-items-center text-muted" aria-hidden="true">|</li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item d-none d-md-flex align-items-center text-muted" aria-hidden="true">|</li>
+          <li class="nav-item"><a class="nav-link" href="index.html#help">Help</a></li>
+          <li class="nav-item ms-md-3 mt-2 mt-md-0">
+            <a class="btn btn-aag-primary btn-sm text-nowrap" href="shopping-cart.html">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" class="me-1">
+                <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L1.01 1.379 1 1H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4"/>
+              </svg>Your Cart
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Section 1: Hero / Tagline Area -->
+    <section class="py-5 text-center" aria-labelledby="hero-tagline-heading">
+      <div class="container py-3">
+        <h1 id="hero-tagline-heading" class="display-6 fw-normal mb-2">
+          Gear Up for Aotearoa's Great Outdoors
+        </h1>
+        <hr class="tagline-rule">
+
+        <div class="row g-4 justify-content-center mb-4 mt-2">
+
+          <!-- Category 1 -->
+          <div class="col-6 col-md-3">
+            <div class="wireframe-category-card p-3 border rounded text-center">
+              <div class="wireframe-img-box rounded mb-3" style="height: 140px;">
+                <svg width="32" height="32" viewBox="0 0 16 16" fill="#888" class="mb-2">
+                  <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0m0 1a7 7 0 1 1 0 14A7 7 0 0 1 8 1"/>
+                </svg>
+              </div>
+              <p class="small fw-bold text-uppercase mb-0">Tramping &amp; Packs</p>
+            </div>
+          </div>
+
+          <!-- Category 2 -->
+          <div class="col-6 col-md-3">
+            <div class="wireframe-category-card p-3 border rounded text-center">
+              <div class="wireframe-img-box rounded mb-3" style="height: 140px;">
+                <svg width="32" height="32" viewBox="0 0 16 16" fill="#888" class="mb-2">
+                  <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0m0 1a7 7 0 1 1 0 14A7 7 0 0 1 8 1"/>
+                </svg>
+              </div>
+              <p class="small fw-bold text-uppercase mb-0">Tents &amp; Shelters</p>
+            </div>
+          </div>
+
+          <!-- Category 3 -->
+          <div class="col-6 col-md-3">
+            <div class="wireframe-category-card p-3 border rounded text-center">
+              <div class="wireframe-img-box rounded mb-3" style="height: 140px;">
+                <svg width="32" height="32" viewBox="0 0 16 16" fill="#888" class="mb-2">
+                  <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0m0 1a7 7 0 1 1 0 14A7 7 0 0 1 8 1"/>
+                </svg>
+              </div>
+              <p class="small fw-bold text-uppercase mb-0">Alpine &amp; Apparel</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="shop.html" class="btn btn-aag-primary px-5 btn-lg">Shop Now</a>
+      </div>
+    </section>
+
+    <hr class="section-divider my-0">
+
+    <!-- Section 2: Featured Products (2-Card Carousel Row with Arrows) -->
+    <section class="py-5" aria-labelledby="featured-heading">
+      <div class="container text-center">
+        <h2 id="featured-heading" class="display-6 fw-normal mb-4">Featured Products</h2>
+
+        <div class="position-relative px-md-5">
+
+          <!-- Left Arrow Control -->
+          <button class="btn btn-link position-absolute start-0 top-50 translate-middle-y text-dark p-0 d-none d-md-block" aria-label="Previous">
+            <svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor">
+              <path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+            </svg>
+          </button>
+
+          <!-- 2 Featured Products side by side -->
+          <div class="row g-4 justify-content-center">
+
+            <!-- Featured Product 1 -->
+            <div class="col-12 col-md-6">
+              <article class="card product-card text-start h-100 border p-3">
+                <div class="wireframe-img-box rounded mb-3" style="height: 240px;">
+                  [Aoraki 2-Person Alpine Tent Image]
+                </div>
+                <div class="d-flex justify-content-between align-items-start">
+                  <div>
+                    <h3 class="h6 text-uppercase fw-bold mb-1">Aoraki 2-Person Alpine Tent</h3>
+                    <p class="price-tag mb-0">$449.00 NZD</p>
+                  </div>
+                  <span class="star-rating small" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </div>
+              </article>
+            </div>
+
+            <!-- Featured Product 2 -->
+            <div class="col-12 col-md-6">
+              <article class="card product-card text-start h-100 border p-3">
+                <div class="wireframe-img-box rounded mb-3" style="height: 240px;">
+                  [Fiordland Gore-Tex Shell Image]
+                </div>
+                <div class="d-flex justify-content-between align-items-start">
+                  <div>
+                    <h3 class="h6 text-uppercase fw-bold mb-1">Fiordland Gore-Tex Shell</h3>
+                    <p class="price-tag mb-0">$329.00 NZD</p>
+                  </div>
+                  <span class="star-rating small" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right Arrow Control -->
+          <button class="btn btn-link position-absolute end-0 top-50 translate-middle-y text-dark p-0 d-none d-md-block" aria-label="Next">
+            <svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor">
+              <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider my-0">
+
+    <!-- Section 3: Newsletter Band -->
+    <section class="py-5 bg-light border-bottom" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-md-6">
+            <h2 id="newsletter-heading" class="h3 fw-normal mb-2">Newsletter</h2>
+            <p class="small text-muted mb-0">
+              Subscribe to receive the latest trail advice, gear drops, and exclusive NZ outdoor offers.
+            </p>
+          </div>
+          <div class="col-12 col-md-6">
+            <form id="newsletterForm" novalidate class="d-flex gap-2">
+              <div class="flex-grow-1">
+                <label for="newsletterEmail" class="visually-hidden">Email Address</label>
+                <input type="email" id="newsletterEmail" class="form-control"
+                       placeholder="Email Address" required>
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+              <button type="submit" class="btn btn-outline-dark px-4 text-nowrap">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Split Showcase / Product Grid -->
+    <section class="py-5" aria-label="Product Catalogue Showcase">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Left: Big Spotlight Product Card -->
+          <div class="col-12 col-md-4">
+            <article class="card product-card h-100 border p-3 d-flex flex-column">
+              <div class="wireframe-img-box rounded mb-3 flex-grow-1" style="min-height: 260px;">
+                [Routeburn 65L Tramping Pack Image]
+              </div>
+              <div class="mt-auto">
+                <h3 class="h6 text-uppercase fw-bold mb-1">Routeburn 65L Tramping Pack</h3>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <p class="price-tag mb-0">$289.00 NZD</p>
+                  <span class="star-rating small">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Right: 2x2 Grid of 4 Products -->
+          <div class="col-12 col-md-8">
+            <div class="row g-3 h-100">
+              <!-- Item 1 -->
+              <div class="col-12 col-sm-6">
+                <article class="card product-card border p-3 h-100">
+                  <div class="wireframe-img-box rounded mb-2" style="height: 120px;">
+                    [Central Otago Merino Top]
+                  </div>
+                  <h3 class="small text-uppercase fw-bold mb-1">Central Otago Merino Top</h3>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <p class="price-tag mb-0 small">$119.00 NZD</p>
+                    <span class="star-rating small">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="col-12 col-sm-6">
+                <article class="card product-card border p-3 h-100">
+                  <div class="wireframe-img-box rounded mb-2" style="height: 120px;">
+                    [Tongariro Carbon Poles]
+                  </div>
+                  <h3 class="small text-uppercase fw-bold mb-1">Tongariro Carbon Poles</h3>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <p class="price-tag mb-0 small">$139.00 NZD</p>
+                    <span class="star-rating small">&#9733;&#9733;&#9733;&#9733;<span class="text-muted">&#9733;</span></span>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="col-12 col-sm-6">
+                <article class="card product-card border p-3 h-100">
+                  <div class="wireframe-img-box rounded mb-2" style="height: 120px;">
+                    [Southern Cross Sleeping Bag]
+                  </div>
+                  <h3 class="small text-uppercase fw-bold mb-1">Southern Cross -5°C Down Bag</h3>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <p class="price-tag mb-0 small">$379.00 NZD</p>
+                    <span class="star-rating small">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Item 4 -->
+              <div class="col-12 col-sm-6">
+                <article class="card product-card border p-3 h-100">
+                  <div class="wireframe-img-box rounded mb-2" style="height: 120px;">
+                    [Alpine 3-Season Backpack]
+                  </div>
+                  <h3 class="small text-uppercase fw-bold mb-1">Alpine 3-Season Tent</h3>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <p class="price-tag mb-0 small">$219.00 NZD</p>
+                    <span class="star-rating small">&#9733;&#9733;&#9733;&#9733;<span class="text-muted">&#9733;</span></span>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider my-0">
+
+    <!-- Section 5: About Section -->
+    <section class="py-5 text-center bg-light" id="about" aria-labelledby="about-heading">
+      <div class="container py-3">
+        <h2 id="about-heading" class="display-6 fw-normal mb-2">About Aotearoa Adventure Gear</h2>
+        <hr class="tagline-rule">
+        <p class="text-muted mx-auto lead" style="max-width: 760px; font-size: 1rem;">
+          Tested in New Zealand's rugged backcountry, from the rainforests of Fiordland to the alpine ridges of the Southern Alps. We supply durable, authentic tramping and outdoor equipment built for Kiwi trails.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer bg-dark text-light py-5">
+    <div class="container">
+      <div class="row g-4 align-items-start mb-4">
+
+        <!-- Logo & Address (Left Column) -->
+        <div class="col-12 col-lg-4 text-center text-lg-start">
+          <div class="d-inline-block bg-white rounded p-2 mb-3">
+            <img src="images/BIT703-A2-01-AotearoaAdventureGearLogo-Graphic-2025-04.png"
+                 alt="Aotearoa Adventure Gear Logo" class="brand-logo">
+          </div>
+          <address class="small fst-normal mb-0 text-muted">
+            142 Colombo Street<br>
+            Christchurch 8011<br>
+            New Zealand
+          </address>
+        </div>
+
+        <!-- Four Columns (Right Columns) -->
+        <div class="col-12 col-lg-8">
+          <div class="row g-4">
+
+            <!-- MAIN MENU -->
+            <div class="col-6 col-sm-3">
+              <h4 class="h6 text-uppercase fw-bold mb-3 text-white">MAIN MENU</h4>
+              <ul class="list-unstyled small mb-0">
+                <li class="mb-2"><a href="index.html" class="text-muted text-decoration-none">Home</a></li>
+                <li class="mb-2"><a href="index.html#about" class="text-muted text-decoration-none">About</a></li>
+                <li class="mb-2"><a href="shop.html" class="text-muted text-decoration-none">Shop</a></li>
+                <li><a href="index.html#help" class="text-muted text-decoration-none">Help</a></li>
+              </ul>
+            </div>
+
+            <!-- COMPANY -->
+            <div class="col-6 col-sm-3">
+              <h4 class="h6 text-uppercase fw-bold mb-3 text-white">COMPANY</h4>
+              <ul class="list-unstyled small mb-0">
+                <li class="mb-2"><a href="#company" class="text-muted text-decoration-none">The Company</a></li>
+                <li class="mb-2"><a href="#careers" class="text-muted text-decoration-none">Careers</a></li>
+                <li><a href="#press" class="text-muted text-decoration-none">Press</a></li>
+              </ul>
+            </div>
+
+            <!-- DISCOVER -->
+            <div class="col-6 col-sm-3">
+              <h4 class="h6 text-uppercase fw-bold mb-3 text-white">DISCOVER</h4>
+              <ul class="list-unstyled small mb-0">
+                <li class="mb-2"><a href="#team" class="text-muted text-decoration-none">The Team</a></li>
+                <li class="mb-2"><a href="#history" class="text-muted text-decoration-none">Our History</a></li>
+                <li><a href="#motto" class="text-muted text-decoration-none">Brand Motto</a></li>
+              </ul>
+            </div>
+
+            <!-- FIND US ON -->
+            <div class="col-6 col-sm-3">
+              <h4 class="h6 text-uppercase fw-bold mb-3 text-white">FIND US ON</h4>
+              <ul class="list-unstyled small mb-0">
+                <li class="mb-2"><a href="#facebook" class="text-muted text-decoration-none">Facebook</a></li>
+                <li class="mb-2"><a href="#twitter" class="text-muted text-decoration-none">Twitter</a></li>
+                <li><a href="#instagram" class="text-muted text-decoration-none">Instagram</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-secondary my-4">
+
+      <p class="small text-muted text-center text-sm-start mb-0">&copy; 2026 Aotearoa Adventure Gear Ltd.</p>
+    </div>
+  </footer>
+
+  <!-- Local Bootstrap 5 JS Bundle -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/custom-script.js"></script>
+</body>
+</html>

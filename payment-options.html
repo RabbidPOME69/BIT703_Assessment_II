@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aotearoa Adventure Gear | Payment Options</title>
+
+  <!-- Local Bootstrap 5 CSS (no CDN required) -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+
+  <!-- Custom CSS files -->
+  <link rel="stylesheet" href="css/custom-nav.css">
+  <link rel="stylesheet" href="css/custom-style.css">
+</head>
+<body>
+
+  <!-- Header & Main Navigation (matches index.html, without search bar) -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-md container py-2" aria-label="Primary Navigation">
+
+      <!-- Brand Logo / Icon -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/BIT703-A2-01-AotearoaAdventureGearLogo-Graphic-2025-04.png"
+             alt="Aotearoa Adventure Gear Logo" class="brand-logo me-2">
+      </a>
+
+      <!-- Mobile menu toggle button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+
+        <!-- Primary Navigation Links -->
+        <ul class="navbar-nav ms-auto align-items-md-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item d-none d-md-flex align-items-center text-muted" aria-hidden="true">|</li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+          <li class="nav-item d-none d-md-flex align-items-center text-muted" aria-hidden="true">|</li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item d-none d-md-flex align-items-center text-muted" aria-hidden="true">|</li>
+          <li class="nav-item"><a class="nav-link" href="index.html#help">Help</a></li>
+          <li class="nav-item ms-md-3 mt-2 mt-md-0">
+            <a class="btn btn-aag-primary btn-sm text-nowrap" href="shopping-cart.html">Your Cart</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-4">
+
+    <!-- Checkout Step Indicator -->
+    <div class="checkout-steps mb-4" aria-label="Checkout Progress">
+      <span class="checkout-step">1. Shopping Cart</span>
+      <span class="checkout-step">2. Shipping Details</span>
+      <span class="checkout-step active">3. Payment Options</span>
+    </div>
+
+    <div class="row g-5">
+
+      <!-- Left Column: Payment Method -->
+      <section class="col-12 col-lg-7" aria-labelledby="payment-method-heading">
+        <h1 id="payment-method-heading" class="h3 mb-3">Payment method</h1>
+        <hr class="section-divider mt-0">
+
+        <form id="paymentForm" novalidate>
+          <!-- Confirmation alert shown when payment form passes validation -->
+          <div id="paymentSuccessAlert" class="alert alert-success d-none" role="alert">
+            <strong>Order Confirmed!</strong> Thank you for shopping with Aotearoa Adventure Gear. Your receipt has been generated.
+          </div>
+
+          <!-- Option 1: Credit Card -->
+          <div class="border rounded p-4 mb-3">
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="paymentMethod" id="payCard" value="card" checked>
+              <label class="form-check-label fw-bold" for="payCard">Credit Card</label>
+              <p class="small text-muted mb-0">Pay securely using your Visa, Mastercard, or American Express card.</p>
+            </div>
+
+            <div id="cardDetailsFields" class="row g-3 mt-2">
+              <div class="col-12 col-sm-6">
+                <label for="cardNumber" class="visually-hidden">Card Number</label>
+                <input type="text" id="cardNumber" class="form-control" inputmode="numeric"
+                       pattern="^[0-9\s]{13,19}$" maxlength="19" placeholder="0000 0000 0000 0000" required>
+                <div class="invalid-feedback">Enter a valid 13 to 19-digit card number.</div>
+              </div>
+              <div class="col-6 col-sm-3">
+                <label for="cardExpiry" class="visually-hidden">Expiry Date (MM/YY)</label>
+                <input type="text" id="cardExpiry" class="form-control"
+                       pattern="^(0[1-9]|1[0-2])\/[0-9]{2}$" maxlength="5" placeholder="MM / YY" required>
+                <div class="invalid-feedback">Enter a valid future MM/YY date.</div>
+              </div>
+              <div class="col-6 col-sm-3">
+                <label for="cardCvv" class="visually-hidden">Security Code (CVV)</label>
+                <input type="text" id="cardCvv" class="form-control" inputmode="numeric"
+                       pattern="^[0-9]{3,4}$" maxlength="4" placeholder="CVV" required>
+                <div class="invalid-feedback">Enter a 3 or 4-digit CVV.</div>
+              </div>
+              <div class="col-12">
+                <label for="cardName" class="visually-hidden">Card Holder Name</label>
+                <input type="text" id="cardName" class="form-control"
+                       minlength="2" maxlength="60" placeholder="Card Holder Name" required>
+                <div class="invalid-feedback">Enter the cardholder's full name (letters and spaces only).</div>
+              </div>
+            </div>
+          </div>
+
+          <hr class="section-divider my-3">
+
+          <!-- Option 2: PayPal -->
+          <div class="border rounded p-4 mb-3">
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="form-check pe-3">
+                <input class="form-check-input" type="radio" name="paymentMethod" id="payPaypal" value="paypal">
+                <label class="form-check-label fw-bold" for="payPaypal">PayPal</label>
+                <p class="small text-muted mb-0">
+                  You will be redirected to your PayPal account to complete your purchase securely in NZD.
+                </p>
+              </div>
+              <span class="fw-bold fs-5 text-secondary fst-italic">PayPal</span>
+            </div>
+          </div>
+
+          <hr class="section-divider my-4">
+
+          <!-- Action Buttons matching wireframe -->
+          <div class="d-flex gap-3">
+            <button type="submit" class="btn btn-aag-primary btn-lg px-4">Pay Now</button>
+            <a href="shopping-cart.html" class="btn btn-outline-secondary btn-lg px-4">Cancel</a>
+          </div>
+        </form>
+      </section>
+
+      <!-- Right Column: Summary -->
+      <aside class="col-12 col-lg-5" aria-labelledby="summary-heading">
+        <h2 id="summary-heading" class="h3 mb-3">Summary</h2>
+        <hr class="section-divider mt-0">
+
+        <div class="summary-box">
+
+          <!-- Item 1 -->
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="wireframe-img-box rounded flex-shrink-0" style="width: 85px; height: 70px;">
+              [Tent Img]
+            </div>
+            <div>
+              <p class="text-uppercase small fw-bold mb-1">Aoraki 2-Person Alpine Tent</p>
+              <p class="price-tag mb-0">$449.00</p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="wireframe-img-box rounded flex-shrink-0" style="width: 85px; height: 70px;">
+              [Merino Img]
+            </div>
+            <div>
+              <p class="text-uppercase small fw-bold mb-1">Central Otago Merino Top</p>
+              <p class="price-tag mb-0">$119.00</p>
+            </div>
+          </div>
+
+          <hr>
+
+          <!-- Collapsible Voucher Row -->
+          <div class="mb-2">
+            <a class="d-flex justify-content-between align-items-center text-decoration-none text-dark small fw-bold"
+               data-bs-toggle="collapse" href="#voucherCollapse" role="button"
+               aria-expanded="false" aria-controls="voucherCollapse">
+              <span>HAVE A VOUCHER?</span>
+              <span>&#9662;</span>
+            </a>
+            <div class="collapse mt-2" id="voucherCollapse">
+              <div class="input-group input-group-sm">
+                <input type="text" class="form-control" placeholder="Enter promo code" aria-label="Promo code">
+                <button class="btn btn-outline-secondary" type="button">Apply</button>
+              </div>
+            </div>
+          </div>
+
+          <hr>
+
+          <!-- Subtotal, Shipping, and Taxes Summary -->
+          <div class="d-flex justify-content-between small mb-2">
+            <span class="text-uppercase text-muted">Subtotal</span>
+            <span class="fw-semibold">$568.00</span>
+          </div>
+          <div class="d-flex justify-content-between small mb-2">
+            <span class="text-uppercase text-muted">Shipping</span>
+            <span class="fw-semibold">$15.00</span>
+          </div>
+          <div class="d-flex justify-content-between small mb-2">
+            <span class="text-uppercase text-muted">Taxes (GST 15%)</span>
+            <span class="fw-semibold">$85.20</span>
+          </div>
+
+          <hr>
+
+          <!-- Total -->
+          <div class="d-flex justify-content-between align-items-center fs-4 fw-bold">
+            <span class="text-uppercase">Total</span>
+            <span>$668.20 NZD</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer (matches index.html style, without logo, address, or sub columns) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="text-center small">
+        <p class="mb-0">
+          <a href="index.html">Home</a>
+          <span class="mx-2 opacity-75" aria-hidden="true">|</span>
+          <a href="index.html#about">About</a>
+          <span class="mx-2 opacity-75" aria-hidden="true">|</span>
+          <a href="shop.html">Shop</a>
+          <span class="mx-2 opacity-75" aria-hidden="true">|</span>
+          <a href="index.html#help">Help</a>
+        </p>
+      </div>
+
+      <hr class="border-secondary my-4">
+      <p class="text-center small mb-0">&copy; 2026 Aotearoa Adventure Gear Ltd.</p>
+    </div>
+  </footer>
+
+  <!-- Local Bootstrap 5 JS Bundle -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/custom-script.js"></script>
+</body>
+</html>
